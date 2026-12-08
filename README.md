@@ -312,4 +312,3 @@ All thresholds are named constants at the top of `v32.py`, so the engine can be 
 **Md. Shahanur Zilane**, Machine Learning & AI Engineer
 
 - GitHub: [ZilanAlvi](https://github.com/ZilanAlvi)
-- LinkedIn: [zilane](https://www.linkedin.com/in/zilane)
